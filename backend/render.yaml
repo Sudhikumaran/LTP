@@ -1,0 +1,17 @@
+{
+  "build": {
+    "env": {
+      "NODE_ENV": "production"
+    }
+  },
+  "run": {
+    "gen": [
+      {
+        "path": "backend/src",
+        "watch": ["**/*.js"],
+        "ignore": [],
+        "build": {}
+      }
+    ]
+  }
+}

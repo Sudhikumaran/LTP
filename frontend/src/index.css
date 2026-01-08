@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-slate-200;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-gradient-to-br from-slate-50 via-blue-50 to-slate-50 text-slate-900 font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  /* Primary Button */
+  .btn-primary {
+    @apply relative inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-primary-600 to-primary-700 px-5 py-2.5 font-medium text-white shadow-lg shadow-primary-500/20 transition-all duration-200 hover:shadow-xl hover:shadow-primary-500/40 hover:from-primary-700 hover:to-primary-800 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 disabled:shadow-none;
+  }
+  
+  /* Secondary Button */
+  .btn-secondary {
+    @apply relative inline-flex items-center justify-center rounded-xl border-2 border-slate-200 bg-white px-5 py-2.5 font-medium text-slate-700 shadow-sm transition-all duration-200 hover:border-slate-300 hover:bg-slate-50 hover:shadow-md active:scale-95 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  
+  /* Danger Button */
+  .btn-danger {
+    @apply relative inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-red-600 to-red-700 px-5 py-2.5 font-medium text-white shadow-lg shadow-red-500/20 transition-all duration-200 hover:shadow-xl hover:shadow-red-500/40 hover:from-red-700 hover:to-red-800 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 disabled:shadow-none;
+  }
+  
+  /* Success Button */
+  .btn-success {
+    @apply relative inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-emerald-600 to-emerald-700 px-5 py-2.5 font-medium text-white shadow-lg shadow-emerald-500/20 transition-all duration-200 hover:shadow-xl hover:shadow-emerald-500/40 hover:from-emerald-700 hover:to-emerald-800 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  
+  /* Input Styling */
+  .input {
+    @apply w-full rounded-xl border-2 border-slate-200 bg-white px-4 py-2.5 font-medium text-slate-900 placeholder-slate-400 shadow-sm transition-all duration-200 focus:border-primary-500 focus:bg-slate-50 focus:outline-none focus:ring-4 focus:ring-primary-500/10;
+  }
+  
+  .textarea {
+    @apply w-full resize-none rounded-xl border-2 border-slate-200 bg-white px-4 py-3 font-medium text-slate-900 placeholder-slate-400 shadow-sm transition-all duration-200 focus:border-primary-500 focus:bg-slate-50 focus:outline-none focus:ring-4 focus:ring-primary-500/10;
+  }
+  
+  /* Card Styling */
+  .card {
+    @apply rounded-2xl border border-slate-200/50 bg-white/80 backdrop-blur-sm p-6 shadow-lg shadow-slate-900/5 transition-all duration-300 hover:shadow-xl hover:shadow-slate-900/10;
+  }
+  
+  .card-elevated {
+    @apply rounded-2xl bg-gradient-to-br from-white to-slate-50/50 p-6 shadow-xl shadow-slate-900/10;
+  }
+  
+  /* Badge Styling */
+  .badge {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-sm font-semibold;
+  }
+  
+  .badge-primary {
+    @apply bg-primary-100 text-primary-700;
+  }
+  
+  .badge-success {
+    @apply bg-emerald-100 text-emerald-700;
+  }
+  
+  .badge-warning {
+    @apply bg-amber-100 text-amber-700;
+  }
+  
+  .badge-danger {
+    @apply bg-red-100 text-red-700;
+  }
+  
+  /* Section Styling */
+  .section-title {
+    @apply text-3xl font-bold tracking-tight text-slate-900;
+  }
+  
+  .section-subtitle {
+    @apply mt-2 text-lg text-slate-600;
+  }
+  
+  /* Gradient Text */
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-600 via-primary-500 to-blue-600 bg-clip-text text-transparent;
+  }
+}
